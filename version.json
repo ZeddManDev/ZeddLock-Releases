@@ -1,0 +1,6 @@
+{
+    "version":  "2.9.0",
+    "notes":  "v2.9.0: Commercial release featuring Win11-parity Lock Screen with instant Recycled Standby lock and smooth cross-fade, Program Files and ProgramData separation, Inno Setup 6 installer with 3-step onboarding, minimalist 7-tab Control Panel (Dark, Light, and Hybrid themes) with centered rounded hover-only tooltips, Win10/11 4-category Windows Traces cleanup, HWID-bound licensing with offline fail-safe unlock, RSA-2048 + SHA-256 signed updates with atomic health-sentinel rollback, strict SYSTEM and Administrators ACLs, and Keyboard Input Guard improvements.",
+    "sha256":  "5c10f9ec93dfe93b74e9a6e6069a59914e58f8448ec323f056a1402514eb44b9",
+    "sig":  "nIICWoBYPXfdC1usQLocWfxQAEm5b0XGTBvwFRkSouQDC8an5awLxVKHj7fdCBUmh2dG0H8ztmzUAwgemsZegs1FqLFZPrQa2aM6xqoOqvExN7kKDWnhhPJ/jKsMkt5940ogYg4083BFxtlfsq8VFiMuQH9OT/F3oVArSeBMvT7RzbRfm0wMmEwWf/xN97gvUOBySfy4WRTYZu8C70SW+OR2QReFoeEv8+zadnanlsXiWWIQBe2L5FkL41LMXNmg3dv5rLA2g6/uhoMhd0Kg1vaiWgxIIzZ8ngBJXFtkuTd3wn/Hu4R4JmP2p0t8TVpU6FgH1Z2nyo8Sl1nLWmieuQ=="
+}
